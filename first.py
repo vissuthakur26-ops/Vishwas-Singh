@@ -1,0 +1,10 @@
+n=15
+b=5
+sum=n+b
+difference=n-b
+product=n*b
+quotient=n/b
+print("result",sum)
+print("result",difference)
+print("result",product)
+print("result",quotient)
